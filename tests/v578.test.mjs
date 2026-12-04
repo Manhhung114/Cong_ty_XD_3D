@@ -3,7 +3,11 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {isTVPLUrl,validateTVPLCandidates,checkTVPLUpdates,TVPL_SCHEMA} from '../src/core/tvpl_sources.js';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const seed=JSON.parse(read('data/legal/MEP_XD_tvpl_candidates.json'));
+// Deterministic synthetic fixture: the live discovery catalog changes every refresh.
+const seed={schema:TVPL_SCHEMA,candidates:[1,2,3,4].map(n=>({
+ linhVuc:'Xây dựng – Quản lý dự án',soHieu:n+'/2025/NĐ-CP',
+ ten:'Văn bản kiểm thử số '+n,duongDan:'https://thuvienphapluat.vn/van-ban/test-'+n+'.aspx'
+}))};
 
 test('V5.7.8 TVPL reference links are strictly validated and separated from official domains',()=>{
  assert.equal(isTVPLUrl('https://m.thuvienphapluat.vn/'),true);
