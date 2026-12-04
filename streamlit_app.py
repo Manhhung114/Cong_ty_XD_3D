@@ -14,6 +14,7 @@ from drive_storage.in_app import require_login, mount_bridge, drive_dialog, acce
 from drive_storage.workspace_ui import load_snapshot, handle_workspace_action, workspace_dialog
 from drive_storage.ai_settings_ui import ai_settings_dialog, ai_connection_dialog
 from drive_storage.v75_rollout import BUILD_LABEL
+from drive_storage.drive_recovery import read_with_recovery, render_recovery
 
 st.set_page_config(
     page_title=f"Công ty Xây dựng & MEP AI 3D · {BUILD_LABEL}", page_icon="🏗️",
@@ -113,6 +114,9 @@ with right:
 
 # Bridge listening for in-sheet actions ("Tải lên" and "Tải xuống").
 action = mount_bridge(st)
+if st.session_state.get("xd_drive_recovery_blocked"):
+    # Ignore stale bridge actions during recovery; never replay a failed write.
+    action = None
 if action:
     # Never display a successful *previous* action as feedback for a new one.
     st.session_state.pop("xd_last_action_notice", None)
@@ -154,11 +158,16 @@ if notice:
                 st.session_state.pop("xd_last_action_notice", None)
                 st.rerun()
 try:
-    shared_state = load_snapshot(st)
+    shared_state = read_with_recovery(lambda: load_snapshot(st))
     shared_state["lastActionNotice"] = notice
-except Exception:
-    st.error("Không đọc được dữ liệu dự án dùng chung từ Drive. Ứng dụng tạm chặn thao tác để bảo vệ dữ liệu. Kiểm tra Manage app → Logs và kết nối Drive.")
+except Exception as exc:
+    st.session_state.xd_drive_recovery_blocked = True
+    st.session_state.pop("drive_in_app_action", None)
+    st.session_state.pop("xd_workspace_dialog", None)
+    render_recovery(st, role, exc)
     st.stop()
+else:
+    st.session_state.pop("xd_drive_recovery_blocked", None)
 
 try:
     page = build(
