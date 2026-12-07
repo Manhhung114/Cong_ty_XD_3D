@@ -1,18 +1,18 @@
 {
   "schema": "mepxd-official-discovery-v1",
-  "generatedAt": "2026-11-30T11:29:52.650547+00:00",
+  "generatedAt": "2026-12-07T11:28:36.872616+00:00",
   "sources": {
     "vbpl_moc": {
       "status": "unavailable",
       "reason": "HTTPError"
     },
     "government": {
-      "status": "ok",
-      "found": 0
+      "status": "unavailable",
+      "reason": "HTTPError"
     },
     "congbao": {
       "status": "ok",
-      "found": 2
+      "found": 9
     },
     "moc": {
       "status": "unavailable",
@@ -43,18 +43,72 @@
   "candidates": [
     {
       "linhVuc": "Xây dựng – Quản lý dự án",
-      "soHieu": "416/2026/NĐ-CP",
-      "ten": "Nghị định số 416/2026/NĐ-CP quy định về chính sách tín dụng ưu đãi hỗ trợ phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi",
-      "duongDan": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-416-2026-nd-cp-471976.htm",
+      "soHieu": "424/2026/NĐ-CP",
+      "ten": "Nghị định số 424/2026/NĐ-CP quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-424-2026-nd-cp-472055.htm",
       "nguon": "Công báo Chính phủ",
       "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
       "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
     },
     {
       "linhVuc": "Xây dựng – Quản lý dự án",
-      "soHieu": "415/2026/NĐ-CP",
-      "ten": "Nghị định số 415/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ",
-      "duongDan": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-415-2026-nd-cp-471975.htm",
+      "soHieu": "428/2026/NĐ-CP",
+      "ten": "Nghị định số 428/2026/NĐ-CP về kinh doanh casino",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-428-2026-nd-cp-472057.htm",
+      "nguon": "Công báo Chính phủ",
+      "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
+      "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
+    },
+    {
+      "linhVuc": "Xây dựng – Quản lý dự án",
+      "soHieu": "429/2026/NĐ-CP",
+      "ten": "Nghị định số 429/2026/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, Nghị định số 193/2025/NĐ-CP, Nghị định số 35/2026/NĐ-CP và Nghị định số 354/2026/NĐ-CP",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-429-2026-nd-cp-472058.htm",
+      "nguon": "Công báo Chính phủ",
+      "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
+      "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
+    },
+    {
+      "linhVuc": "Xây dựng – Quản lý dự án",
+      "soHieu": "55/2026/TT-BNNMT",
+      "ten": "Thông tư số 55/2026/TT-BNNMT quy định danh mục các lĩnh vực và thời hạn người có chức vụ, quyền hạn không được thành lập, giữ chức danh, chức vụ quản lý, điều hành doanh nghiệp tư nhân, công ty trách nhiệm hữu hạn, công ty cổ phần, công ty hợp danh, hợp tác xã sau khi thôi giữ chức vụ thuộc phạm vi quản lý của Bộ Nông nghiệp và Môi trường",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2026-tt-bnnmt-472052.htm",
+      "nguon": "Công báo Chính phủ",
+      "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
+      "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
+    },
+    {
+      "linhVuc": "Xây dựng – Quản lý dự án",
+      "soHieu": "56/2026/TT-BNNMT",
+      "ten": "Thông tư số 56/2026/TT-BNNMT quy định tiêu chí phân loại; tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực nông nghiệp và môi trường",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2026-tt-bnnmt-472053.htm",
+      "nguon": "Công báo Chính phủ",
+      "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
+      "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
+    },
+    {
+      "linhVuc": "Xây dựng – Quản lý dự án",
+      "soHieu": "57/2026/TT-BNNMT",
+      "ten": "Thông tư số 57/2026/TT-BNNMT quy định kỹ thuật về xây dựng cơ sở dữ liệu bản đồ 3D mức chi tiết LoD0 và LoD1 từ dữ liệu ảnh hàng không",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2026-tt-bnnmt-472054.htm",
+      "nguon": "Công báo Chính phủ",
+      "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
+      "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
+    },
+    {
+      "linhVuc": "Xây dựng – Quản lý dự án",
+      "soHieu": "139/2026/VBHN-TT",
+      "ten": "Văn bản hợp nhất số 139/2026/VBHN-TT-BCT hợp nhất Thông tư Ban hành quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-139-2026-vbhn-tt-bct-472073.htm",
+      "nguon": "Công báo Chính phủ",
+      "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
+      "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
+    },
+    {
+      "linhVuc": "Xây dựng – Quản lý dự án",
+      "soHieu": "138/2026/VBHN-TT",
+      "ten": "Văn bản hợp nhất số 138/2026/VBHN-TT-BCT hợp nhất Thông tư Ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng",
+      "duongDan": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-138-2026-vbhn-tt-bct-472072.htm",
       "nguon": "Công báo Chính phủ",
       "tinhTrang": "Chờ đối chiếu nguồn và hiệu lực",
       "kiemChung": "Chỉ phát hiện liên kết trên trang nguồn, chưa xác minh hiệu lực"
